@@ -1,0 +1,42 @@
+name: budget_tracker
+description: A simple budget tracking Flutter app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.19.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Local storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Charts
+  fl_chart: ^1.1.1
+
+  # Formatting
+  intl: ^0.20.2
+  google_fonts: ^6.3.3
+
+  # Firebase (compatible versions for web)
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  firebase_auth_web: ^6.1.0
+  cloud_firestore: ^6.1.0
+
+  # Notifications
+  flutter_local_notifications: ^19.5.0
+
+  # CSV Export
+  csv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
